@@ -1,0 +1,164 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #d9a7c7, #fffcdc);
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background: rgba(25, 118, 210, 0.9);
+  color: white;
+  padding: 15px 30px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+nav a:hover, .active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Sections (glass effect cards) */
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Home */
+.home {
+  text-align: center;
+}
+
+.home h2 {
+  color: #1976d2;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.home p {
+  font-size: 18px;
+}
+
+/* Bio-data */
+.bio {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.profile-pic {
+  width: 220px;
+  border-radius: 50%;
+  border: 6px solid #1976d2;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.bio-info h2 {
+  color: #d81b60;
+  margin-bottom: 15px;
+}
+
+.bio-info ul {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.bio-info li {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+.bio-info a {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.bio-info a:hover {
+  text-decoration: underline;
+}
+
+/* Resume */
+.resume h2 {
+  color: #d81b60;
+  margin-top: 20px;
+  font-size: 22px;
+}
+
+.resume ul {
+  margin: 10px 0 20px 20px;
+}
+
+.resume p {
+  font-size: 16px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 18px;
+  background: #1976d2;
+  color: white;
+  margin-top: 40px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
